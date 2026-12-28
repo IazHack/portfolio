@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blackjack en Java | Isaac Crispini</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<a class="retour-haut" href="#top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+    const fleche = document.querySelector('.retour-haut');
+
+    function afficherFleche() {
+        fleche.classList.toggle('visible', window.scrollY >= 300);
+    }
+
+    window.addEventListener('scroll', afficherFleche);
+    afficherFleche();
+</script>
+<body>
+<header>
+    <a class="nom" href="index.html">Isaac Crispini</a>
+    <nav>
+        <a href="index.html" >Présentation</a>
+
+        <details class="menu">
+            <summary class="actif">Projets</summary>
+            <div class="sous-menu">
+                                    <a href="blackjack.html" aria-current="page">Blackjack en Java</a>
+                                    <a href="mewhenimove.html" >Jeu &quot;mewhenimove&quot;</a>
+                                    <a href="dominion.html" >Dominion Seaside en Java</a>
+                            </div>
+        </details>
+
+        <a href="cv.html" >CV et contact</a>
+    </nav>
+</header>
+<main>
+    <h1>Blackjack en Java</h1>
+<p class="periode">Semestres 1 et 2</p>
+<section>
+    <h2>Contexte</h2>
+    <p>Il s&#039;agit d&#039;un jeu de blackjack codé en Java, qui s&#039;affiche directement dans 
+                    le terminal. Le projet s&#039;est déroulé dans le cadre du cours d&#039;initiation au 
+                    développement commencé au début de la première année. On nous a permis de commencer le 
+                    travail sur un squelette de code afin de ne pas perdre de temps, mais nous avons tout 
+                    de même dû le comprendre pour pouvoir l&#039;utiliser durant le reste du projet.</p>
+</section>
+<section>
+    <h2>Apprentissages</h2>
+    <p>J&#039;ai pu apprendre le travail en équipe, car nous passions dans différents 
+                    groupes en fonction des phases du projet, ainsi qu&#039;une initiation avancée au 
+                    développement, c&#039;est-à-dire savoir mener à bien un projet avec ses propres outils, 
+                    avant de continuer avec la qualité de développement, qui a ensuite pu être mise à 
+                    profit lors de la seconde phase.</p>
+</section>
+<figure>
+            <img src="ressources/img/blackjack.png" alt="Trace du projet Blackjack en Java">
+        <figcaption>Extrait du fonctionnement de Blackjack.java. Il met en lumière comment 
+                    nous pouvons modéliser une application même sans utiliser d&#039;interface graphique.</figcaption>
+</figure></main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jeu &quot;mewhenimove&quot; | Isaac Crispini</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<a class="retour-haut" href="#top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+    const fleche = document.querySelector('.retour-haut');
+
+    function afficherFleche() {
+        fleche.classList.toggle('visible', window.scrollY >= 300);
+    }
+
+    window.addEventListener('scroll', afficherFleche);
+    afficherFleche();
+</script>
+<body>
+<header>
+    <a class="nom" href="index.html">Isaac Crispini</a>
+    <nav>
+        <a href="index.html" >Présentation</a>
+
+        <details class="menu">
+            <summary class="actif">Projets</summary>
+            <div class="sous-menu">
+                                    <a href="blackjack.html" >Blackjack en Java</a>
+                                    <a href="mewhenimove.html" aria-current="page">Jeu &quot;mewhenimove&quot;</a>
+                                    <a href="dominion.html" >Dominion Seaside en Java</a>
+                            </div>
+        </details>
+
+        <a href="cv.html" >CV et contact</a>
+    </nav>
+</header>
+<main>
+    <h1>Jeu &quot;mewhenimove&quot;</h1>
+<p class="periode">Code Game Jam, semestre 2, 30 h</p>
+<section>
+    <h2>Contexte</h2>
+    <p>Il s&#039;agit d&#039;un jeu intitulé &quot;mewhenimove&quot;, créé en équipe lors de la Code 
+                    Game Jam 2026. Vous y contrôler une sorte de palet qui glisse dans la direction 
+                    opposée à la souris, comme si on l&#039;y envoyait. C&#039;est une sorte de combinaison entre 
+                    Angry Birds, un jeu de hockey ou de golf et un jeu d&#039;exploration vu du dessus.</p>
+</section>
+<section>
+    <h2>Apprentissages</h2>
+    <p>Ce jeu m&#039;a permis d&#039;approfondir mes connaissances en GameMaker Language 
+                    ainsi que mes aptitudes à travailler en équipe sous des conditions assez rudes, car je 
+                    me suis rendu compte d&#039;à quel point 30h était peu pour conceptualiser et réaliser un 
+                    jeu, et que celui-ci soit fun.</p>
+</section>
+<figure>
+            <img src="ressources/img/mewhenimove.png" alt="Trace du projet Jeu &quot;mewhenimove&quot;">
+        <figcaption>Malgré les apparences (les graphismes on dû être faits en dernier), le 
+                    gameplay est très fun et pourrait même, par la suite, donner lieu à des extensions.</figcaption>
+</figure></main>
+</body>
+</html>

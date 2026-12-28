@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV et contact | Isaac Crispini</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<a class="retour-haut" href="#top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+    const fleche = document.querySelector('.retour-haut');
+
+    function afficherFleche() {
+        fleche.classList.toggle('visible', window.scrollY >= 300);
+    }
+
+    window.addEventListener('scroll', afficherFleche);
+    afficherFleche();
+</script>
+<body>
+<header>
+    <a class="nom" href="index.html">Isaac Crispini</a>
+    <nav>
+        <a href="index.html" >Présentation</a>
+
+        <details class="menu">
+            <summary class="">Projets</summary>
+            <div class="sous-menu">
+                                    <a href="blackjack.html" >Blackjack en Java</a>
+                                    <a href="mewhenimove.html" >Jeu &quot;mewhenimove&quot;</a>
+                                    <a href="dominion.html" >Dominion Seaside en Java</a>
+                            </div>
+        </details>
+
+        <a href="cv.html" aria-current="page">CV et contact</a>
+    </nav>
+</header>
+<main>
+    <h1>CV et contact</h1>
+<p><a class="bouton" href="ressources/files/isaac_crispini_cv.pdf">Voir mon CV (PDF)</a></p>
+<section>
+    <h2>Me contacter</h2>
+    <p>E-mail : <a href="mailto:crispini.isaac@gmail.com>">crispini.isaac@gmail.com</a></p>
+    <p>Téléphone : <a href="tel:+33784404112">07 84 40 41 12</a></p>
+    <p><a href="https://www.linkedin.com/in/isaac-crispini/">Profil LinkedIn</a></p>
+    <p><a href="https://github.com/iazhack">Profil GitHub</a></p>
+</section>
+</main>
+</body>
+</html>

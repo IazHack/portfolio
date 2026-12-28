@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dominion Seaside en Java | Isaac Crispini</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+    <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<a class="retour-haut" href="#top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+    const fleche = document.querySelector('.retour-haut');
+
+    function afficherFleche() {
+        fleche.classList.toggle('visible', window.scrollY >= 300);
+    }
+
+    window.addEventListener('scroll', afficherFleche);
+    afficherFleche();
+</script>
+<body>
+<header>
+    <a class="nom" href="index.html">Isaac Crispini</a>
+    <nav>
+        <a href="index.html" >Présentation</a>
+
+        <details class="menu">
+            <summary class="actif">Projets</summary>
+            <div class="sous-menu">
+                                    <a href="blackjack.html" >Blackjack en Java</a>
+                                    <a href="mewhenimove.html" >Jeu &quot;mewhenimove&quot;</a>
+                                    <a href="dominion.html" aria-current="page">Dominion Seaside en Java</a>
+                            </div>
+        </details>
+
+        <a href="cv.html" >CV et contact</a>
+    </nav>
+</header>
+<main>
+    <h1>Dominion Seaside en Java</h1>
+<p class="periode">Semestre 2</p>
+<section>
+    <h2>Contexte</h2>
+    <p>Il s&#039;agit d&#039;une adaptation du célèbre jeu de deck building Dominion en Java, 
+                    JavaFX et FXML. Durant la phase 1, nous avons dû créer le code du jeu, et durant la 
+                    phase 2, son interface graphique. Le projet se tenait dans le cadre du cours de 
+                    développement orienté objet et de développement IHM (interface homme-machine).</p>
+</section>
+<section>
+    <h2>Apprentissages</h2>
+    <p>Le projet se déroulait encore une fois en groupe. Il m&#039;a permis de 
+                    découvrir des fonctions que nous n&#039;avions pas vu en cours, telles que les animations 
+                    en JavaFX, ainsi que la conversion de règles plus complexes que celle d&#039;un blackjack 
+                    en code, ce qui nous a demandé plus d&#039;efforts pour réussir à écrire du code de qualité.</p>
+</section>
+<figure>
+            <img src="ressources/img/dominion.png" alt="Trace du projet Dominion Seaside en Java">
+        <figcaption>Ceci est un extrait du code des noms des cartes que nous avons eu à créer 
+                    pour le jeu.</figcaption>
+</figure></main>
+</body>
+</html>

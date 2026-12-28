@@ -1,0 +1,174 @@
+:root {
+    --fond: #f3f7fb;
+    --texte: #14222f;
+    --bleu: #2c567a;
+    --trait: #9dc3e6;
+    --sur-bleu: #fff;
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fond: #101a24;
+        --texte: #e4edf5;
+        --bleu: #9dc3e6;
+        --trait: #2c567a;
+        --sur-bleu: #101a24;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font: 1.1rem/1.6 "Source Sans 3", sans-serif;
+}
+
+header {
+    padding: 1rem max(1rem, calc(50% - 22rem));
+    border-bottom: 6px solid var(--bleu);
+}
+
+h1, h2, .nom {
+    font-family: "Pixelify Sans", monospace;
+    color: var(--bleu);
+    line-height: 1.2;
+}
+
+.nom {
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+nav {
+    display:flex;
+    flex-wrap: wrap;
+    gap: .25rem 1.25rem;
+    margin-top: .5rem;
+}
+
+a {
+    color: var(--bleu);
+}
+
+nav a[aria-current] {
+    font-weight:600;
+    text-decoration-thickness:4px;
+}
+
+main {
+    max-width: 46rem;
+    margin: auto;
+    padding: 1rem 1rem 4rem;
+}
+
+h1 {
+    font-size:2.4rem;
+}
+
+section {
+    border-top:2px solid var(--trait);
+    margin-top:2rem;
+}
+
+.period {
+    font-weight: 600;
+}
+
+figure {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.vide {
+    border: 2px dashed var(--bleu);
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+.bouton {
+    display: inline-block;
+    background: var(--bleu);
+    color: var(--sur-bleu);
+    padding: .6rem 1.2rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.menu {
+    position: relative;
+}
+
+.menu summary {
+    cursor: pointer;
+    color: var(--bleu);
+    list-style: none;
+    text-decoration: underline;
+}
+
+.menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu summary.actif {
+    font-weight: 600;
+    text-decoration-thickness: 4px;
+}
+
+.sous-menu {
+    position: absolute;          /* passe par-dessus la page */
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: max-content;
+    max-width: 70vw;             /* pour les petits écrans */
+    max-height: 60vh;
+    overflow-y: auto;            /* défilement si la liste devient longue */
+    background: var(--fond);
+    border: 2px solid var(--bleu);
+}
+
+.sous-menu a {
+    display: block;
+    padding: .4rem 1rem;
+}
+
+.menu summary::after {
+    content: " ▾";
+    display: inline-block;
+    margin-left: .3rem;
+}
+
+.menu[open] summary::after {
+    content: " ▴";
+}
+
+.retour-haut {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--bleu);
+    color: var(--sur-bleu);
+    font-size: 1.5rem;
+    text-decoration: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s, visibility .3s;
+}
+
+.retour-haut.visible {
+    opacity: 1;
+    visibility: visible;
+}
